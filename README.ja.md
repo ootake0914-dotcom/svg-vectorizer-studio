@@ -64,3 +64,7 @@ python src/vectorize_cli.py input.png -o output.svg --ai --compress
 ## ライセンス
 
 [MIT License](LICENSE)
+
+### サードパーティ・クレジット
+
+- **Real-ESRGAN**（`RealESRGAN_x4plus_anime_6B`、初回実行時に自動取得）: Copyright (c) 2021, Xintao Wang — [BSD 3-Clause License](https://github.com/xinntao/Real-ESRGAN/blob/master/LICENSE)

@@ -98,3 +98,7 @@ svg-vectorizer-studio/
 ## License
 
 [MIT License](LICENSE)
+
+### Third-Party Credits
+
+- **Real-ESRGAN** (`RealESRGAN_x4plus_anime_6B`, downloaded automatically at runtime): Copyright (c) 2021, Xintao Wang — [BSD 3-Clause License](https://github.com/xinntao/Real-ESRGAN/blob/master/LICENSE).
