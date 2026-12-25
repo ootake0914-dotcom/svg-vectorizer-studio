@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.DS_Store
+Thumbs.db
+output/
+models/*.pth
+models/*.onnx
+*.obj
+*.exp
+*.lib
