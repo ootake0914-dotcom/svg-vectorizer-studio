@@ -13,6 +13,22 @@ A high-precision raster-to-SVG vectorization toolset powered by **Real-ESRGAN 4x
 - **Lightweight Compression & Restoration Modes**: Optional filters to prune tiny noise contours for smaller SVGs or denoise/sharpen rough input images.
 - **CLI Support (`src/vectorize_cli.py`)**: Scriptable command-line interface for automation and batch workflows.
 
+## Benchmark (Real-World Photo: 2000×1500px)
+
+Comparison against `vtracer` (default color spline preset: `layer_difference=16`, `hierarchical=stacked`, `filter_speckle=4`) on a challenging sky/cloud/ocean photo with smooth gradients and fine sea foam:
+
+| Tool | Time | Paths | SVG Size | PSNR (higher is better) | MAE (lower is better) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| `vtracer` (color spline) | 7.24 s | 9,298 | 5,418 KB | 17.30 dB | 26.49 |
+| **SVG Vectorizer Studio (Standard)** | 5.52 s | 75,378 | 19,242 KB | **34.39 dB** | **3.35** |
+| **SVG Vectorizer Studio (Compress)** | **3.31 s** | 19,708 | **2,969 KB** | **33.17 dB (+15.87 dB)** | **3.44** |
+
+### Full Comparison
+![Full Photo Benchmark](docs/images/benchmark_photo_full.png)
+
+### Zoomed Comparison (Horizon, Clouds & Sea Foam)
+![Zoomed Photo Benchmark](docs/images/benchmark_photo_crop.png)
+
 ## Quick Start
 
 ### 1. Install Dependencies
